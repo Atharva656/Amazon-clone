@@ -1,0 +1,117 @@
+:root {
+  --ax-page-width: 350px;
+  --ax-page-width-wide: 500px;
+}
+
+.body {
+  font-family: "Amazon Ember";
+  color: #0f1111;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.sign-in-main {
+  gap: 16px;
+}
+
+.logo-inner {
+  margin-top: 12px;
+}
+
+.logo-span-bg-img {
+  background-image: url("images/5T1LhWvoCAUYuYP.png");
+  background-size: 512px 256px;
+  background-repeat: no-repeat;
+  background-position: -2px -168px;
+  height: 31px;
+  width: 103px;
+}
+
+.login-content-inner {
+  max-width: var(--ax-page-width);
+  border: 1px solid #d5d9d9;
+  border-radius: 8px;
+  padding: 20px 26px;
+
+  h1 {
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 36px;
+  }
+}
+
+.input-and-btn-main {
+  margin-bottom: 14px;
+}
+
+.input-main {
+  border: 1px solid #888c8c;
+  border-radius: 3px;
+  box-shadow: 0 1px 2px rgba(15, 17, 17, 0.15) inset;
+  outline: 0;
+
+  input {
+    padding: 5px 11px;
+    height: 32px;
+    border: none;
+    box-shadow: none;
+    background: 0 0;
+    outline: 0;
+    flex: 1;
+  }
+}
+
+.input-main:focus-within {
+  outline: 2px solid #888c8c;
+  outline-offset: 2px;
+  border-color: #007185;
+}
+
+.add-to-cart-span {
+  background-color: #ffd814;
+  border: 1px solid #ffd814;
+  border-radius: 100px;
+  padding: 5px 11px;
+  font-size: 14px;
+  line-height: 20px;
+
+  button {
+    background: 0 0;
+    border: 0;
+    outline: 0;
+  }
+}
+
+.add-to-cart-span:hover {
+  background-color: #ffce12;
+  border-color: #ffce12;
+}
+
+.cart-empty-msg-p {
+  font-size: 13px;
+  line-height: 16px;
+  margin: 16px 0 0;
+}
+
+@media (max-width: 480px) {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  .login-content-main {
+    width: 100%;
+    padding: 0 12px;
+  }
+
+  .login-content-inner {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .login-content-inner h1 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+}

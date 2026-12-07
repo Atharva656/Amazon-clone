@@ -1,0 +1,1827 @@
+{
+  "menus": [
+    {
+      "id": 1,
+      "name": "Amazon Pay",
+      "link": "amazonpay.html"
+    },
+
+    {
+      "id": 2,
+      "name": "Mobiles",
+      "link": "mobiles.html"
+    },
+
+    {
+      "id": 3,
+      "name": "Today's Deal",
+      "link": "todaysdeal.html"
+    },
+
+    {
+      "id": 4,
+      "name": "Coupons",
+      "link": "coupons.html"
+    },
+
+    {
+      "id": 5,
+      "name": "Flights",
+      "link": "flights.html"
+    },
+
+    {
+      "id": 6,
+      "name": "Electronics",
+      "link": "electronics.html"
+    },
+
+    {
+      "id": 8,
+      "name": "New Releases",
+      "link": "newreleases.html"
+    },
+
+    {
+      "id": 9,
+      "name": "Bestsellers",
+      "link": "bestsellers.html"
+    },
+
+    {
+      "id": 10,
+      "name": "Computers",
+      "link": "computers.html"
+    },
+
+    {
+      "id": 11,
+      "name": "Fashion",
+      "link": "fashion.html"
+    },
+
+    {
+      "id": 12,
+      "name": "Home & Kitchen",
+      "link": "home&kitchen.html"
+    },
+
+    {
+      "id": 13,
+      "name": "Pet Supplies",
+      "link": "petsupplies.html"
+    },
+
+    {
+      "id": 14,
+      "name": "Sports, Fitness & Outdoors",
+      "link": "sportsfitnessoutdoors.html"
+    },
+
+    {
+      "id": 15,
+      "name": "Baby",
+      "link": "baby.html"
+    },
+
+    {
+      "id": 16,
+      "name": "Video Games",
+      "link": "videogames.html"
+    },
+
+    {
+      "id": 17,
+      "name": "Books",
+      "link": "books.html"
+    },
+
+    {
+      "id": 18,
+      "name": "Kindle eBooks",
+      "link": "kindle_ebooks.html"
+    },
+
+    {
+      "id": 19,
+      "name": "Custom Products",
+      "link": "customproducts.html"
+    },
+
+    {
+      "id": 20,
+      "name": "Fresh",
+      "link": "fresh.html"
+    },
+
+    {
+      "id": 21,
+      "name": "Grocery & Gourmet Foods",
+      "link": "grocery&gourmetfoods.html"
+    },
+
+    {
+      "id": 22,
+      "name": "Toys & Games",
+      "link": "toys&games.html"
+    },
+
+    {
+      "id": 23,
+      "name": "Car & Motorbike",
+      "link": "car&motorbike.html"
+    },
+
+    {
+      "id": 24,
+      "name": "Customer Service",
+      "link": "customerservice.html"
+    },
+
+    {
+      "id": 25,
+      "name": "Gift Cards",
+      "link": "giftcards.html"
+    },
+
+    {
+      "id": 26,
+      "name": "Home Improvement",
+      "link": "homeimprovement.html"
+    },
+
+    {
+      "id": 27,
+      "name": "Beauty & Personal Care",
+      "link": "beauty&personalcare.html"
+    },
+
+    {
+      "id": 28,
+      "name": "Prime",
+      "link": "prime.html"
+    },
+
+    {
+      "id": 29,
+      "name": "Audible",
+      "link": "audible.html"
+    },
+
+    {
+      "id": 30,
+      "name": "AmazonBasics",
+      "link": "amazonbasics.html"
+    },
+
+    {
+      "id": 31,
+      "name": "Health, Household & Personal Care",
+      "link": "healthhouseholdpersonalcare.html"
+    }
+  ],
+
+  "firstCarousel": [
+    {
+      "id": 1,
+      "video": "videos/B19sFqLksDL.mp4",
+      "img": "images/download.jpg"
+    },
+
+    {
+      "id": 2,
+      "img": "images/712mFDAk+2L._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹499",
+      "type": "Sneakers",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 3,
+      "img": "images/71431x3LNhL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹699",
+      "type": "Bestselling Watches",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 4,
+      "img": "images/71bAzCHHsML._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹399",
+      "type": "Kurtas & kurta sets",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 5,
+      "img": "images/71bJaPsRXSL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹799",
+      "type": "Garden solar lights for festive decor",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 6,
+      "img": "images/71drnNCQLQL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹99",
+      "type": "Stationery & office supplies",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 7,
+      "img": "images/71RiaEkjVRL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Under ₹399",
+      "type": "Sarees",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    },
+
+    {
+      "id": 10,
+      "img": "images/71IsBKpwSTL._AC_AIweblab1431263,T1_FMavif_SF1282.5,2052_QL54_.avif",
+      "price": "Min. 60% off",
+      "type": "Charging accessories",
+      "contentImg": "images/21i4P56Hm4L._AIweblab1431263,T1_FMavif_SF693,117_QL54_._FMpng_.png",
+      "TC": "T&C apply"
+    }
+  ],
+
+  "products": [
+    {
+      "headTitle": "Trending deals",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/61+-miwwAqL._AC_AIweblab1374086,T2_FMavif_SF232.5,232.5_QL54_.avif",
+          "productName": "Rexona Coconut and O…",
+          "price": "₹99.00",
+          "mrp": "M.R.P:",
+          "mrpDiscount": "₹185.00",
+          "off": "46% off",
+          "offer": "Great Indian Festival"
+        },
+
+        {
+          "id": 2,
+          "img": "images/51Sr3N7cwjL._AC_AIweblab1374086,T2_FMavif_SF232.5,232.5_QL54_.avif",
+          "productName": "Himalaya Herbals Nee…",
+          "price": "₹99.00",
+          "mrp": "M.R.P:",
+          "mrpDiscount": "₹185.00",
+          "off": "46% off",
+          "offer": "Great Indian Festival"
+        },
+
+        {
+          "id": 3,
+          "img": "images/81NMs8icjXL._AC_AIweblab1374086,T2_FMavif_SF232.5,232.5_QL54_.avif",
+          "productName": "Himalaya Anti-Hair Fal…",
+          "price": "₹159.00",
+          "mrp": "M.R.P:",
+          "mrpDiscount": "₹319.00",
+          "off": "50% off",
+          "offer": "Great Indian Festival"
+        },
+
+        {
+          "id": 4,
+          "img": "images/61A+UIxRA5L._AC_AIweblab1374086,T2_FMavif_SF232.5,232.5_QL54_.avif",
+          "productName": "urban Wipe Kitchen Cl…",
+          "price": "₹174.00",
+          "mrp": "M.R.P:",
+          "mrpDiscount": "₹299.00",
+          "off": "42% off",
+          "offer": "Great Indian Festival"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    },
+
+    {
+      "headTitle": "Deals on fashion, home & more",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/71rkDplMcJL._SR210,210_.jpg",
+          "dealText": "Mega savings"
+        },
+
+        {
+          "id": 2,
+          "img": "images/71i42op++8L._SR210,210_.jpg",
+          "dealText": "Unmissable deals"
+        },
+
+        {
+          "id": 3,
+          "img": "images/71zqHne+pmL._SR210,210_.jpg",
+          "dealText": "Explore more"
+        },
+
+        {
+          "id": 4,
+          "img": "images/71cZTsv3FLL._SR210,210_.jpg",
+          "dealText": "Lowest prices ever"
+        }
+      ]
+    }
+  ],
+
+  "footer": [
+    {
+      "footerHeading": "Get to Know Us",
+      "footerLinks": [
+        "About Amazon",
+        "Careers",
+        "Press Releases",
+        "Amazon Science"
+      ]
+    },
+
+    {
+      "footerHeading": "Connect with Us",
+      "footerLinks": ["Facebook", "Twitter", "Instagram"]
+    },
+
+    {
+      "footerHeading": "Make Money with Us",
+      "footerLinks": [
+        "Sell on Amazon",
+        "Careers",
+        "Sell under Amazon Accelerator",
+        "Protect and Build Your Brand",
+        "Amazon Global Selling",
+        "Supply to Amazon",
+        "Become an Affiliate",
+        "Fulfilment by Amazon",
+        "Advertise Your Products",
+        "Amazon Pay on Merchants"
+      ]
+    },
+
+    {
+      "footerHeading": "Let Us Help You",
+      "footerLinks": [
+        "Your Account",
+        "Returns Centre",
+        "Recalls and Product Safety Alerts",
+        "100% Purchase Protection",
+        "Amazon App Download",
+        "Help"
+      ]
+    }
+  ],
+
+  "product-list": [
+    {
+      "id": 1,
+      "result": "Results",
+      "resultText": "Check each product page for other buying options."
+    },
+
+    {
+      "id": 2,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 3,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 4,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 5,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 6,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 7,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    }
+  ],
+
+  "phones": [
+    {
+      "id": 0,
+      "result": "Results",
+      "resultText": "Check each product page for other buying options."
+    },
+
+    {
+      "id": 1,
+      "img": "images/61135j8fPJL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Apple iPhone 16 128 GB: 5G Mobile Phone with Camera Control, A18 Chip and a Big Boost in Battery Life. Works with AirPods; Black",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "76,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹89,999",
+      "offDiscount": "14% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+4 other colors/patterns"
+    },
+
+    {
+      "id": 2,
+      "img": "images/4143cMel2GL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "46,595",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹69,999",
+      "offDiscount": "33% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 3,
+      "img": "images/517UoOWwJNL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (Navy, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery Life",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "46,996",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹89,999",
+      "offDiscount": "48% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 4,
+      "img": "images/71E-J09sb6L._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "iPhone 18 Pro (2 TB) - Silver, 6.3-inch Super Retina XDR Display, A20 Pro Chip",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "3,14,900",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹3,14,900",
+      "offDiscount": "0% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 5,
+      "img": "images/61T18EfkX0L._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "OnePlus Nord CE6 Lite | 8GB+128GB | Hyper Black | Segment's Fastest Dimensity 7400 Apex Processor | 7000mAh Battery | Segment's Highest 144Hz Refresh Rate | 50MP Main Camera, 4K Video Recording",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "30,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹33,999",
+      "offDiscount": "9% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 6,
+      "img": "images/61rbuaZn+AL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "OnePlus N6x | 6GB+128GB | Burgundy Red | 7000mAh Battery | Power for Days | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Military-Grade Durability",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "24,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹30,999",
+      "offDiscount": "19% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 7,
+      "img": "images/610lbucItmL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Samsung Galaxy M07 Mobile (Black, 4GB RAM, 64GB Storage) | MediaTek Helio G99 | AnTuTu 624K | IP54| 50MP Camera | 7.6mm Slim | 5000mAh Battery | 25W Fast Charging | 6 Gen OS Upgrades | Without Charger",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "11,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹16,999",
+      "offDiscount": "29% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 8,
+      "img": "images/61sqmXjimPL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Motorola Edge 60 Fusion 5G, Pantone Mykonos Blue, 256 GB, 12 GB RAM",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "28,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹37,999",
+      "offDiscount": "24% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 9,
+      "img": "images/41rjOIqU5pL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Google Pixel 10a 5G (Fog, 8GB RAM, 256GB Storage)",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "54,465",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹55,999",
+      "offDiscount": "6% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 10,
+      "img": "images/51gtdr2AaoL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Nothing Phone (4b) 5G (White, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 4 Octa-Core Processor | 50MP + 8MP Dual Rear Camera | 16MP Front Camera | 6.77-inch AMOLED Display | 6000mAh Battery |",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "31,444",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹54,999",
+      "offDiscount": "43% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 11,
+      "img": "images/51Y00Dl1dXL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Samsung Galaxy A17 5G, 6GB RAM, 128GB, Black",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "22,699",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹38,999",
+      "offDiscount": "42% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 12,
+      "img": "images/61AsNTuJ6mL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "OnePlus 15R | 16GB+512GB | Charcoal Black | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery | Personalised AI | Game-Changing 165Hz Display | IP68 IP69 IP66 & IP69K | 4K 120fps Video",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "66,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹68,999",
+      "offDiscount": "3% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+2 other colors/patterns"
+    },
+
+    {
+      "id": 13,
+      "productImg": "images/71HReMsMPrL._AC_UY327_FMwebp_QL65_.webp",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera,5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED 2X,Galaxy AI, Knox Security, S Pen Included",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "96,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    }
+  ],
+
+  "home-appliances": [
+    {
+      "id": 0,
+      "result": "Results",
+      "resultText": "Check each product page for other buying options."
+    },
+
+    {
+      "id": 1,
+      "img": "images/61zR9qsrjjL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Morphy Richards Digital OTG|Capacity - 29 Litre with 13 Preset Menu|Rotisserie,Convection,In-Built Air-Fryer & Dehydrator Function|2-Yr Warranty",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "8,639",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "18,999",
+      "offDiscount": "55% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 2,
+      "img": "images/71eR9cmy1wL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "USHA 4002 800 Watt 2 Rod Halogen Heater with Safety Mesh(Grey)",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1.799",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹2,400",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 3,
+      "img": "images/71rH4vEE4nL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "NutriPro Juicer Mixer Grinder Stainless Steel - Smoothie Maker - 500 Watts (2 Jars &amp; 1 Blade, Silver) - 2 Year Warranty",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,599",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹5000",
+      "offDiscount": "68% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 4,
+      "img": "images/81hFpIf36KL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Cookwell Multipurpose Cook Kettle With 1.5L Nonstick Inner Pot (600W)",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,199",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹2000",
+      "offDiscount": "40% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 5,
+      "img": "images/71qJW8dUOwL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Bosch 13 Place Setting (fits up to 70 utensils) Free-Standing Dishwasher for Indian Utensils | Hygiene+ & Intensive Kadhai Program (SMS66GI01I, Inbuilt Heater, Removes 99.9% Germs, Silver Inox)",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "47,590",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹61.190",
+      "offDiscount": "22% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 6,
+      "img": "images/51oFD6HsQ+L._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Shark HP150IN Air Purifier | 600 sq.ft Coverage | 5 Year NeverChange True HEPA Filter | Captures 99.98% Dust, Smoke & Allergens | 4-Layer Filtration | PM1.0/PM2.5/PM10 | 2 Years Warranty",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "19,999",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹24,990",
+      "offDiscount": "20% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 7,
+      "img": "images/51lYFOP2mUL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Milton Rapid Electric Kettle 1.8L | 1500 Watts | Stainless Steel Hot Water portable Electric Kettle for Home, Office | Auto Shut-Off with Wide Mouth | Cool-touch Handle and Single-Touch Lid Lock",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "699",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1499",
+      "offDiscount": "53% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 8,
+      "img": "images/71El9U-3cQL._AC_UY327_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "LG 7 Kg 5 Star Smart Inverter Technology Fully Automatic Top Load Washing Machine (T70VBMB1Z, Auto Prewash, Turbodrum, Stainless Steel drum, LED Display, Smart Diagnosis Middle Black)",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "19,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹27,490",
+      "offDiscount": "27% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    }
+  ],
+
+  "laptops": [
+    {
+      "id": 0,
+      "result": "Results",
+      "resultText": "Check each product page for other buying options."
+    },
+
+    {
+      "id": 1,
+      "img": "images/7180wRdlw4L._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Lenovo LOQ 15IRX10 Gaming Laptop 2025 15.6” FHD 1920x1080 Display IPS 144hz Intel Core i7-13650HX GeForce RTX 5060 8G GDDR7 16GB DDR5 512GB SSD Backlit KB Wi-Fi 6 Bluetooth 5.2 Windows 11 Home",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,85,000",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹2,25,000",
+      "offDiscount": "18% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 2,
+      "img": "images/61I43SYGRQL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Samsung Galaxy Book4 15.6' Full HD Screen | Intel Core i5 1335U Processor | 16GB RAM | 512GB SSD | Windows 11 Home | ms-Office | Fingerprint Reader | Intel Iris XE Graphics | NP750XGJ-LG7IN | Grey.",
+      "rating": "4.3",
+      "ratingNum": "(39)",
+      "sales": "300 bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "66,690",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹82,789",
+      "offDiscount": "19% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 3,
+      "img": "images/71Ns2zvEMCL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU (16GB/512GB/39.62 cms (15.6) FHD/Windows 11 Home) FA506NCG-HN443W",
+      "rating": "4.4",
+      "ratingNum": "(5)",
+      "sales": "50+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "93,900",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,49,000",
+      "offDiscount": "37% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 4,
+      "img": "images/812Ztt+O-9L._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "ASUS ROG Strix Scar 18 (2026),Intel Core Ultra 9 (Series 2),RTX 5090-24GB,64GB RAM (Upgradeable),2TB SSD,4K FHD+,18'(45 cm),Win 11,M365 Basic(1Y),Office 24,Black,3.7 Kg,G835LXG-TQ492WS,Gaming Laptop",
+      "rating": "5.0",
+      "ratingNum": "(1)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "6,99,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹7,79,990",
+      "offDiscount": "10% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 5,
+      "img": "images/81fyeRNwpKL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "ASUS TUF A15 (2026),Smartchoice,AMD Ryzen 7 8845HS,RTX 3050,16GB RAM (Upgradeable Upto 64GB),512GB SSD,FHD,15.6'(39.6 cm),Win 11,M365 Basic(1Y),Office 24,Black,2.3 Kg,FA506NCG-HN192WS,Gaming Laptop",
+      "rating": "4.2",
+      "ratingNum": "(47)",
+      "sales": "500+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,10,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,55,990",
+      "offDiscount": "29% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 6,
+      "img": "images/51BV4vFUFpL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "acer Aspire, AMD Ryzen 7-7730U, 16GB RAM, 512GB SSD, Full HD 15.6'/39.62cm, Windows 11 Home, Pure Silver, 1.79KG, AS15-42, WiFi 6, AMD Graphics, Backlit Keyboard, 55Wh Battery Laptop",
+      "rating": "3.4",
+      "ratingNum": "(49)",
+      "sales": "50+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "69,989",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹75,990",
+      "offDiscount": "8% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 7,
+      "img": "images/717zG1xkhAL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "HP OMEN Transcend 14 AI Gaming Laptop 14.0' 2.8K (Intel Ultra 9-285H, GeForce RTX 5070 8GB, 32GB LPDDR5X, 1TB PCIe SSD, Win 11 Pro) w/DKZ USB Port Expander",
+      "rating": "4.4",
+      "ratingNum": "(3.9K)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "2,39,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹4,25,000",
+      "offDiscount": "44% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 8,
+      "img": "images/714BSYMVhlL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "MSI Katana 15 HX Intel Core i9 14th Gen 14900HX (16GB/1TB SSD/Windows 11 Home/RTX 5050 8GB GDDR7/165Hz QHD Display/2 Year Warranty) B14WEK-264IN Gaming Laptop (15.6 Inch, Black, 2.4 Kg)",
+      "rating": "5.0",
+      "ratingNum": "(3)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,89,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹2,49,990",
+      "offDiscount": "24% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 9,
+      "img": "images/7164hQOfDuL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Acer ALG, Intel Core5-210H Processor, NVIDIA GeForceRTX 3050-4GB DDR6, Office 2024 + M365 Basic,16GB RAM/512GB SSD, FHD 15.6', 144Hz, Win 11 Home, Titanium Gray, 1.99 KG, AL15G-53, Gaming Laptop",
+      "rating": "3.8",
+      "ratingNum": "(22)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "89,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,11,900",
+      "offDiscount": "20% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 10,
+      "img": "images/51NFLyVe95L._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Acer Aspire 7 Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home/6 GB Graphics/NVIDIA GeForce RTX 4050) A715-79G Gaming Laptop (15.6 inch, Flame Black, 1.99 kg, with MS Office",
+      "rating": "2.8",
+      "ratingNum": "(4)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "1,04,699",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,25,000",
+      "offDiscount": "16% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 11,
+      "img": "images/71FVyverqHL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "HP 15, AMD Ryzen 5 7520U (16GB DDR4, 512GB SSD) FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365 Basic(1yr), Offic24, Silver,1.59kg, fc0806AU/690AU, FHD Camera w/Privacy Shutter, Backlit Laptop",
+      "rating": "4.0",
+      "ratingNum": "(55)",
+      "sales": "1K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "74,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹96,409",
+      "offDiscount": "22% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 12,
+      "img": "images/710AaeonMdL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Lenovo IdeaPad Slim 3 Smartchoice 13th Gen, Core i7-13620H, 16GB RAM, 512GB SSD, WUXGA IPS, 15.3 inch (38.8cm), Windows 11, Office 24, Grey, 1.6Kg, 83K1016UIN, Top Metal Cover, Backlit KB, Laptop",
+      "rating": "4.1",
+      "ratingNum": "(36)",
+      "sales": "200+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "87,101",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,16,890",
+      "offDiscount": "25% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 13,
+      "img": "images/81c6CME0d9L._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "Lenovo Legion Pro 7 (2026) Intel Core Ultra 9 290HX Plus | NVIDIA RTX 5090 24GB (64GB RAM/1TB SSD/WQXGA OLED/240Hz/16(40.6cm)/Windows 11/Black/2.5Kg), 83F500Q6IN AI Gaming Laptop",
+      "rating": "5.0",
+      "ratingNum": "(1)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "6,28,490",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹10,79,890",
+      "offDiscount": "42% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    },
+
+    {
+      "id": 14,
+      "img": "images/71JBj4exrFL._AC_UL480_FMwebp_QL65_AIweblab1378949,T1_.webp",
+      "productDetail": "ASUS ROG Zephyrus Duo 16 (2026),Intel Core Ultra 9 386H (Series 3),RTX 5070 Ti-12GB,32GB RAM,2TB SSD,3K OLED,16'(40 cm),120Hz,Win 11,M365 Basic(1Y),Office 24,Grey,2.8 Kg,GX651AR-SR074WS,Gaming Laptop",
+      "rating": "5.0",
+      "ratingNum": "(5)",
+      "sales": "5K+ bought in past month",
+      "offer": "Mega Festival Deal",
+      "ruppeeSign": "₹",
+      "price": "5,69,990",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹7,69,990",
+      "offDiscount": "26% off",
+      "emi": "Save extra with No Cost EMI",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDate": "Thu, 29 Oct",
+      "getBefore": "Arrives before Diwali",
+      "addCart": "Add to cart",
+      "morePatterns": "+3 other colors/patterns"
+    }
+  ],
+
+  "main-product-specs": [
+    {
+      "id": 1,
+      "category": "Brand",
+      "specs": "Samsung"
+    },
+
+    {
+      "id": 2,
+      "category": "Operating System",
+      "specs": "Android 16 with One UI 8.5"
+    },
+
+    {
+      "id": 3,
+      "category": "RAM Memory Installed Size",
+      "specs": "12 GB"
+    },
+
+    {
+      "id": 4,
+      "category": "CPU Model",
+      "specs": "Snapdragon 8 Elite"
+    },
+
+    {
+      "id": 5,
+      "category": "CPU Speed",
+      "specs": "4.47 GHz"
+    }
+  ],
+
+  "about-items": [
+    {
+      "id": 1,
+      "points": "𝐆𝐀𝐋𝐀𝐗𝐘 𝐀𝐈 𝐀𝐍𝐃 𝐍𝐎𝐖 𝐁𝐑𝐈𝐄𝐅 – Enter the new era of 5G smartphone AI with a companion that stays one-step ahead of your needs. Let natural conversation guide you through everyday tasks without switching between multiple apps, while Now Brief keeps you updated with your schedule, reminders, battery status, and Energy Score, all within One UI."
+    },
+
+    {
+      "id": 2,
+      "points": "𝐆𝐄𝐌𝐈𝐍𝐈 𝐋𝐈𝐕𝐄 – Get real-time answers and ideas with Google Gemini Live. Chat freely, attach images, and prepare for presentations with quick responses that adapt to your style. Simply press and hold the side button to access Google Gemini for help."
+    },
+
+    {
+      "id": 3,
+      "points": "𝐔𝐋𝐓𝐑𝐀 𝐖𝐈𝐃𝐄 𝐂𝐀𝐌𝐄𝐑𝐀 – Capture razor-sharp details from Wide to Telephoto and even Ultra Wide. Whether shooting landscapes or zoomed-in portraits, the AI-enhanced ProVisual Engine and 200MP camera delivers vivid colors with exceptional clarity, showcased beautifully on an immersive display. Store it all with 12GB of memory and up to 256GB, 512GB or 1TB of storage."
+    },
+
+    {
+      "id": 4,
+      "points": "𝐒𝐍𝐀𝐏𝐃𝐑𝐀𝐆𝐎𝐍 𝟖 𝐄𝐋𝐈𝐓𝐄 – Experience unmatched power with the Snapdragon 8 Elite processor, custom-tuned for Galaxy. Enjoysmoother gaming, real-time ray tracing, and advanced Vulkan optimization for immersive gameplay."
+    },
+
+    {
+      "id": 5,
+      "points": "𝐄𝐗𝐂𝐋𝐔𝐒𝐈𝐕𝐄 𝐁𝐑𝐀𝐍𝐃 𝐏𝐑𝐎𝐌𝐈𝐒𝐄 – The Galaxy S25 Ultra 5G mobile is made in India, and combining it with its 5000mAh ultra long battery life, one can now safeguard their data with defense-grade Samsung Knox security and enjoy fast, reliable, and secure payments anywhere with Samsung Wallet. Stay worry free with the largest service network for smartphones, now serviced at more than 3300 touchpoints."
+    }
+  ],
+
+  "cart-items": [
+    {
+      "id": 1,
+      "img": "images/71HReMsMPrL._AC_AA360_.avif",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, 5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED…",
+      "available": "In stock",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDateTime": "Tomorrow 8 am - 12 pm",
+      "avaibleCheckout": "available at checkout",
+      "badgeImg": "images/fba-badge_18px._CB485936079_.png",
+      "variant": [
+        {
+          "id": 1,
+          "variantQ": "Size: ",
+          "variantA": "12GB + 256GB"
+        },
+
+        {
+          "id": 2,
+          "variantQ": "Style Name: ",
+          "variantA": "With exchange bonus or No cost EMI"
+        },
+
+        {
+          "id": 3,
+          "variantQ": "Colour: ",
+          "variantA": "Titanium Black"
+        }
+      ],
+
+      "discPerc": "-12% ",
+      "ruppeeSign": "₹",
+      "price": "1,14,999",
+      "zero": "00",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "emiOpt": "Up to 5% back with Amazon Pay ICICI card",
+      "terms": "Terms",
+
+      "itemCount": "1",
+      "delete": "Delete",
+      "saveLater": "Save for later",
+      "share": "Share"
+    },
+
+    {
+      "id": 1,
+      "img": "images/71HReMsMPrL._AC_AA360_.avif",
+      "productDetail": "Samsung Galaxy S25 Ultra 5G AI Smartphone (Titanium Black, 12GB RAM, 256GB Storage), 200MP Camera, 5000mAh Ultra Long Battery, QHD+ Dynamic AMOLED…",
+      "available": "In stock",
+      "freeDelivery": "FREE Delivery",
+      "deliveryDateTime": "Tomorrow 8 am - 12 pm",
+      "avaibleCheckout": "available at checkout",
+      "badgeImg": "images/fba-badge_18px._CB485936079_.png",
+      "variant": [
+        {
+          "id": 1,
+          "variantQ": "Size: ",
+          "variantA": "12GB + 256GB"
+        },
+
+        {
+          "id": 2,
+          "variantQ": "Style Name: ",
+          "variantA": "With exchange bonus or No cost EMI"
+        },
+
+        {
+          "id": 3,
+          "variantQ": "Colour: ",
+          "variantA": "Titanium Black"
+        }
+      ],
+
+      "discPerc": "-12% ",
+      "ruppeeSign": "₹",
+      "price": "1,14,999",
+      "zero": "00",
+      "mrp": "M.R.P:",
+      "mrpDiscount": "₹1,29,999",
+      "emiOpt": "Up to 5% back with Amazon Pay ICICI card",
+      "terms": "Terms",
+
+      "itemCount": "1",
+      "delete": "Delete",
+      "saveLater": "Save for later",
+      "share": "Share"
+    }
+  ]
+}
